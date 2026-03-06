@@ -1,0 +1,466 @@
+.ibl-tour-manager-admin,
+.indie-backline-tour-manager-admin {
+    max-width: 1200px;
+}
+
+.ibl-tour-manager-settings,
+.indie-backline-tour-manager-settings-page {
+    background: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.ibl-tour-manager-controls,
+.indie-backline-tour-manager-controls {
+    margin: 20px 0;
+}
+
+.tour-stops-list {
+    margin-top: 20px;
+}
+
+.tour-stop-item {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.stop-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.stop-order {
+    background: #2271b1;
+    color: #fff;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.stop-header h3 {
+    margin: 0;
+    flex-grow: 1;
+}
+
+.stop-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.stop-details {
+    margin-left: 45px;
+}
+
+.stop-details p {
+    margin: 5px 0;
+}
+
+/* Modal Styles */
+.ibl-tour-manager-modal,
+.indie-backline-tour-manager-modal {
+    display: none;
+    position: fixed;
+    z-index: 100000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 0;
+    border: 1px solid #888;
+    width: 90%;
+    max-width: 800px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-radius: 4px;
+}
+
+.modal-header {
+    padding: 20px;
+    background: #2271b1;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 4px 4px 0 0;
+}
+
+.modal-header h2 {
+    margin: 0;
+    color: #fff;
+}
+
+.close-modal {
+    color: #fff;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.close-modal:hover {
+    opacity: 0.7;
+}
+
+#stop-form, #tour-form {
+    padding: 20px;
+}
+
+#stop-form .form-table, #tour-form .form-table {
+    margin-top: 0;
+}
+
+#stop-form .form-table th, #tour-form .form-table th {
+    width: 200px;
+    padding: 15px 10px 15px 0;
+}
+
+#stop-form .form-table td, #tour-form .form-table td {
+    padding: 15px 10px;
+}
+
+#stop-form .submit, #tour-form .submit {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+/* Loading and Messages */
+.ibl-tour-manager-message {
+    padding: 15px 20px;
+    margin: 15px 0;
+    border-radius: 4px;
+    position: relative;
+    z-index: 100001;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.ibl-tour-manager-message.success {
+    background: #d4edda;
+    border: 2px solid #c3e6cb;
+    color: #155724;
+}
+
+.ibl-tour-manager-message.error {
+    background: #f8d7da;
+    border: 2px solid #f5c6cb;
+    color: #721c24;
+    font-weight: 500;
+}
+
+.ibl-tour-manager-message strong {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.ibl-tour-manager-close-msg {
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.ibl-tour-manager-close-msg:hover {
+    opacity: 1;
+}
+
+/* Ensure messages in modals are visible */
+.ibl-tour-manager-modal .ibl-tour-manager-message,
+.indie-backline-tour-manager-modal .ibl-tour-manager-message {
+    margin: 0 0 20px 0;
+    position: relative;
+    z-index: 100002;
+}
+
+/* Setlist Styles */
+.setlist-section {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+}
+
+.setlist-section h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.setlist-section h4 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+#setlist-songs-list {
+    margin-top: 15px;
+}
+
+.setlist-song-row {
+    margin-bottom: 15px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+.setlist-song-row .dashicons-menu {
+    color: #666;
+    cursor: move;
+}
+
+.setlist-song-row input.song-name {
+    flex: 1;
+    min-width: 200px;
+}
+
+.setlist-song-row input.song-duration {
+    width: 120px;
+}
+
+.setlist-song-row .song-notes {
+    width: 100%;
+    margin-top: 5px;
+}
+
+.song-audio-preview {
+    margin-top: 5px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+#setlist-audio-preview {
+    margin-top: 10px;
+}
+
+#setlist-audio-preview audio {
+    width: 100%;
+    max-width: 400px;
+    margin-top: 5px;
+}
+
+#setlist-audio-remove-btn,
+.song-audio-remove-btn {
+    margin-left: 5px;
+}
+
+/* Setlist modal (Add/Edit Setlist) – padding and spacing */
+#setlist-modal .modal-content {
+    padding: 0;
+}
+
+#setlist-modal #setlist-form {
+    padding: 24px 28px 28px;
+}
+
+#setlist-modal .form-table {
+    margin-top: 0;
+}
+
+#setlist-modal .form-table th {
+    width: 200px;
+    padding: 18px 14px 18px 0;
+    vertical-align: top;
+}
+
+#setlist-modal .form-table td {
+    padding: 18px 10px;
+}
+
+#setlist-modal .form-table tr + tr th,
+#setlist-modal .form-table tr + tr td {
+    padding-top: 4px;
+}
+
+#setlist-modal .form-table input[type="text"],
+#setlist-modal .form-table textarea {
+    margin-bottom: 4px;
+}
+
+#setlist-modal .form-table .description {
+    margin: 8px 0 0;
+    line-height: 1.5;
+}
+
+#setlist-modal .form-table .button {
+    padding: 6px 14px;
+    min-height: 36px;
+}
+
+#setlist-modal #standalone-setlist-audio-preview {
+    margin-top: 12px;
+}
+
+#setlist-modal h4 {
+    margin-top: 24px;
+    margin-bottom: 12px;
+    padding-top: 4px;
+}
+
+#setlist-modal #standalone-add-song-btn {
+    padding: 8px 16px;
+    min-height: 38px;
+}
+
+#setlist-modal #standalone-setlist-songs-list {
+    margin-top: 16px;
+}
+
+#setlist-modal .submit {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid #ddd;
+}
+
+#setlist-modal .submit .button {
+    padding: 8px 18px;
+    min-height: 38px;
+}
+
+#setlist-modal .submit .button + .button {
+    margin-left: 12px;
+}
+
+.venue-results-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.venue-result {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    cursor: pointer;
+    background: #f9f9f9;
+}
+
+.venue-result:hover,
+.venue-result:focus,
+.venue-result:active {
+    background: #e9e9e9;
+}
+
+.venue-result:focus {
+    outline: 2px solid #2271b1;
+    outline-offset: -2px;
+}
+
+@media (max-width: 782px) {
+    .modal-content {
+        width: calc(100% - 24px);
+        margin: 20px auto;
+        max-height: calc(100vh - 40px);
+        overflow-y: auto;
+    }
+
+    .modal-header {
+        padding: 14px 16px;
+    }
+
+    #stop-form,
+    #tour-form,
+    #setlist-modal #setlist-form {
+        padding: 14px 16px 18px;
+    }
+
+    #stop-form .form-table,
+    #tour-form .form-table,
+    #setlist-modal .form-table {
+        width: 100%;
+    }
+
+    #stop-form .form-table tr,
+    #tour-form .form-table tr,
+    #setlist-modal .form-table tr {
+        display: block;
+        margin-bottom: 12px;
+    }
+
+    #stop-form .form-table th,
+    #tour-form .form-table th,
+    #setlist-modal .form-table th,
+    #stop-form .form-table td,
+    #tour-form .form-table td,
+    #setlist-modal .form-table td {
+        display: block;
+        width: 100%;
+        padding: 6px 0;
+    }
+
+    #stop-form .form-table input[type="text"],
+    #stop-form .form-table input[type="url"],
+    #stop-form .form-table input[type="number"],
+    #stop-form .form-table input[type="time"],
+    #stop-form .form-table input[type="date"],
+    #stop-form .form-table select,
+    #stop-form .form-table textarea,
+    #tour-form .form-table input[type="text"],
+    #tour-form .form-table input[type="url"],
+    #tour-form .form-table input[type="number"],
+    #tour-form .form-table select,
+    #tour-form .form-table textarea,
+    #setlist-modal .form-table input[type="text"],
+    #setlist-modal .form-table input[type="url"],
+    #setlist-modal .form-table input[type="number"],
+    #setlist-modal .form-table select,
+    #setlist-modal .form-table textarea {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .tour-selector {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .tour-selector .button {
+        width: 100%;
+    }
+
+    .stop-header {
+        flex-wrap: wrap;
+        row-gap: 8px;
+    }
+
+    .stop-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .stop-actions .button {
+        flex: 1 1 120px;
+        min-height: 40px;
+    }
+
+    .stop-details {
+        margin-left: 0;
+    }
+
+    .submit .button {
+        width: 100%;
+        margin: 0 0 10px 0;
+        min-height: 40px;
+    }
+
+    #setlist-modal .submit .button + .button {
+        margin-left: 0;
+    }
+}

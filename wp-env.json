@@ -1,0 +1,9 @@
+{
+  "core": "WordPress",
+  "mappings": {
+    "wp-content/plugins/indie-backline-tour-manager": "."
+  },
+  "plugins": [
+    "indie-backline-tour-manager"
+  ]
+}
